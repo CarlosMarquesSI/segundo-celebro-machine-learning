@@ -1,29 +1,36 @@
 # 🧠 Segundo Cérebro — Machine Learning
 
-Projeto de estudos desenvolvido com o objetivo de construir uma base de conhecimento organizada sobre **Machine Learning (Aprendizado de Máquina)**, utilizando inteligência artificial como ferramenta de pesquisa, aprendizagem e organização do conhecimento.
+Projeto desenvolvido como parte de uma atividade de aprendizagem, com o objetivo de construir um **segundo cérebro especializado em Machine Learning (Aprendizado de Máquina)** utilizando inteligência artificial como ferramenta de pesquisa, estudo, organização e recuperação do conhecimento.
 
-A proposta é reunir conceitos teóricos, fontes de estudo, experimentos práticos e materiais de apoio em um único repositório, criando uma base de conhecimento que possa ser consultada e ampliada continuamente.
+A proposta consiste em reunir fontes confiáveis, conceitos teóricos, explicações, experimentos práticos e materiais de apoio em uma base de conhecimento estruturada, que possa ser consultada, revisada e ampliada continuamente.
 
-## Objetivos
+O projeto utiliza o **NotebookLM** como ferramenta central para consulta e exploração das fontes, enquanto o GitHub é utilizado para documentar, organizar e versionar o conhecimento produzido.
+
+## 🎯 Objetivos
 
 - Compreender os fundamentos do Machine Learning.
 - Estudar os principais algoritmos e suas aplicações.
 - Entender as etapas de preparação, treinamento e avaliação de modelos.
 - Conhecer métricas utilizadas para avaliar modelos de classificação.
 - Desenvolver experimentos práticos utilizando Python e Scikit-learn.
-- Organizar e documentar o conhecimento adquirido durante os estudos.
+- Utilizar inteligência artificial para apoiar a pesquisa e a aprendizagem.
+- Construir uma base de conhecimento organizada, documentada e expansível.
 
-## Conteúdos estudados
+## 📚 Conteúdos estudados
 
-### Fundamentos de Machine Learning
+### 01. Fundamentos de Machine Learning
 
 - Conceitos de aprendizado de máquina.
 - Diferenças entre programação tradicional e Machine Learning.
-- Aprendizado supervisionado.
+- Aprendizado supervisionado, não supervisionado e por reforço.
 - Dados de entrada (`X`) e rótulos (`y`).
 - Treinamento e previsão de modelos.
+- Estimadores, Transformers e Pipelines.
+- Árvores de Decisão e Random Forest.
 
-### Preparação e processamento de dados
+**Material:** [01 — Fundamentos de Machine Learning](estudos/01-fundamentos-machine-learning.md)
+
+### 02. Preparação e processamento de dados
 
 - Extração de características de textos.
 - `CountVectorizer` e `TfidfVectorizer`.
@@ -31,7 +38,9 @@ A proposta é reunir conceitos teóricos, fontes de estudo, experimentos prátic
 - Data Leakage.
 - Pipelines de processamento e treinamento.
 
-### Avaliação de modelos de classificação
+**Status:** Em desenvolvimento.
+
+### 03. Avaliação de modelos de classificação
 
 - Matriz de confusão.
 - Acurácia (Accuracy).
@@ -40,6 +49,8 @@ A proposta é reunir conceitos teóricos, fontes de estudo, experimentos prátic
 - F1-Score.
 - Curva ROC e ROC-AUC.
 - PR-AUC.
+
+**Material:** [03 — Métricas de Classificação](estudos/03-metricas-classificacao.md)
 
 ## 💻 Experimento prático
 
@@ -69,12 +80,32 @@ O experimento utiliza um conjunto pequeno e sintético de mensagens, criado excl
 
 > **Observação:** os resultados são referentes a um conjunto de teste com apenas cinco mensagens. Portanto, não representam uma avaliação confiável da capacidade de generalização do modelo em situações reais.
 
-## 🛠️ Tecnologias utilizadas
+**Código:** [Detector de Spam](codigos/span-detector.py)
+
+## 🤖 Segundo cérebro com inteligência artificial
+
+O NotebookLM foi utilizado como ferramenta de apoio à construção da base de conhecimento especializada em Machine Learning.
+
+A ferramenta permite consultar as fontes adicionadas, elaborar perguntas, explorar conceitos, produzir explicações e organizar informações para os estudos.
+
+O processo de construção envolve:
+
+1. Seleção e inclusão de fontes relacionadas ao tema.
+2. Configuração de instruções para orientar o especialista.
+3. Elaboração de perguntas sobre os conteúdos estudados.
+4. Análise das respostas e das referências apresentadas.
+5. Revisão técnica e organização do conhecimento.
+6. Documentação dos resultados neste repositório.
+
+As respostas geradas por inteligência artificial são tratadas como material de apoio e passam por revisão antes de serem incorporadas à documentação.
+
+## 🛠️ Tecnologias e ferramentas
 
 - **Python:** linguagem utilizada nos experimentos.
 - **Scikit-learn:** biblioteca de aprendizado de máquina.
+- **NotebookLM:** ferramenta de pesquisa e organização do conhecimento.
 - **Git e GitHub:** versionamento e documentação do projeto.
-- **Gemini Notebook:** ferramenta de apoio à pesquisa, organização e construção do conhecimento.
+- **Markdown:** formato utilizado para organizar os estudos.
 
 ## 📁 Organização do repositório
 
@@ -84,6 +115,7 @@ segundo-celebro-machine-learning/
 ├── README.md
 │
 ├── estudos/
+│   ├── 01-fundamentos-machine-learning.md
 │   └── 03-metricas-classificacao.md
 │
 ├── codigos/
@@ -93,22 +125,27 @@ segundo-celebro-machine-learning/
 │   ├── fontes-textuais.md
 │   └── fontes-videos.md
 │
+├── diretrizes/
+│   └── instrucao-especialista.md
+│
 ├── materiais/
 │
-├── evidencias/
-│
-└── diretrizes/
-    └── instrucao-especialista.md
+└── evidencias/
 ```
+
+*Observação: a estrutura será atualizada conforme novos estudos, fontes e materiais forem adicionados.*
 
 ## 🚀 Próximas etapas
 
+- Documentar o estudo sobre preparação de dados e Data Leakage.
 - Ampliar os estudos sobre algoritmos de Machine Learning.
 - Explorar outros modelos de classificação.
 - Desenvolver novos experimentos com conjuntos de dados mais representativos.
 - Estudar técnicas de avaliação e validação de modelos.
-- Documentar novas descobertas e aplicações práticas.
+- Organizar as fontes e evidências utilizadas na construção do segundo cérebro.
 
 ## 📌 Sobre o projeto
 
-Este repositório faz parte de uma atividade
+Este repositório faz parte de uma atividade acadêmica voltada à utilização de inteligência artificial para construção de uma base de conhecimento especializada.
+
+Além de documentar os estudos sobre Machine Learning, o projeto busca demonstrar como ferramentas de IA podem apoiar a aprendizagem, a pesquisa e a organização do conhecimento, mantendo a revisão crítica e a validação das informações como etapas fundamentais do processo.
