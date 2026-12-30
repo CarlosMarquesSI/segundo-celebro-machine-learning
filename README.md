@@ -1,34 +1,83 @@
 # 🧠 Segundo Cérebro — Machine Learning
 
-Projeto desenvolvido como parte de uma atividade de aprendizagem, com o objetivo de construir um **segundo cérebro especializado em Machine Learning (Aprendizado de Máquina)** utilizando inteligência artificial como ferramenta de pesquisa, estudo, organização e recuperação do conhecimento.
+Projeto desenvolvido como parte de uma atividade de aprendizagem, com o objetivo de construir um segundo cérebro especializado em **Machine Learning (Aprendizado de Máquina)** utilizando inteligência artificial para pesquisar, estudar, organizar e recuperar conhecimento.
 
-A proposta consiste em reunir fontes confiáveis, conceitos teóricos, explicações, experimentos práticos e materiais de apoio em uma base de conhecimento estruturada, que possa ser consultada, revisada e ampliada continuamente.
+A proposta é reunir fontes confiáveis em diferentes formatos, explorar conceitos teóricos, realizar experimentos práticos e produzir materiais de estudo em uma base de conhecimento organizada.
 
-O projeto utiliza o **NotebookLM** como ferramenta central para consulta e exploração das fontes, enquanto o GitHub é utilizado para documentar, organizar e versionar o conhecimento produzido.
+O **NotebookLM** é utilizado como ferramenta central de consulta às fontes, enquanto o GitHub documenta e versiona os conhecimentos e materiais produzidos.
 
 ## 🎯 Objetivos
 
-- Compreender os fundamentos do Machine Learning.
+- Compreender os fundamentos de Machine Learning.
 - Estudar os principais algoritmos e suas aplicações.
 - Entender as etapas de preparação, treinamento e avaliação de modelos.
-- Conhecer métricas utilizadas para avaliar modelos de classificação.
+- Conhecer as métricas utilizadas na avaliação de modelos de classificação.
 - Desenvolver experimentos práticos utilizando Python e Scikit-learn.
-- Utilizar inteligência artificial para apoiar a pesquisa e a aprendizagem.
-- Construir uma base de conhecimento organizada, documentada e expansível.
+- Construir um notebook especialista baseado em fontes confiáveis.
+- Utilizar inteligência artificial como apoio à pesquisa e à aprendizagem crítica.
 
-## 📚 Conteúdos estudados
+## 📚 Fontes de conhecimento
+
+As fontes foram selecionadas considerando sua relevância técnica, credibilidade e contribuição para o estudo de Machine Learning.
+
+| Fonte | Contribuição e motivo da escolha |
+|---|---|
+| [Scikit-learn Documentation](https://scikit-learn.org/1.10/getting_started.html) | Documentação oficial da biblioteca, utilizada para estudar estimadores, pré-processamento, pipelines e avaliação de modelos. |
+| [An Introduction to Statistical Learning](https://www.statlearning.com/) | Livro acadêmico de referência sobre fundamentos estatísticos e métodos de aprendizado de máquina, com abordagem didática e exemplos. |
+| [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) | Curso educacional do Google que apresenta conceitos fundamentais de Machine Learning e exemplos práticos. |
+| [StatQuest with Josh Starmer](https://www.youtube.com/@statquest) | Canal educacional que explica conceitos estatísticos e algoritmos de Machine Learning de maneira visual e didática. |
+| [StatQuest — Random Forests Part 1](https://www.youtube.com/watch?v=J4Wdy0Wc_xQ) | Vídeo utilizado para aprofundar o funcionamento de Random Forest. |
+
+Os materiais textuais e audiovisuais estão documentados em:
+
+- [Fontes textuais](fontes/fontes-textuais.md)
+- [Fontes em vídeo](fontes/fontes-videos.md)
+
+## 🤖 Notebook especialista — NotebookLM
+
+Foi construído um notebook especializado em Machine Learning, alimentado pelas fontes selecionadas para servir como ambiente de pesquisa e aprendizagem.
+
+A configuração do especialista estabelece orientações para:
+
+- Responder com base nas fontes disponíveis.
+- Priorizar a precisão técnica.
+- Explicar conceitos de maneira didática.
+- Diferenciar conceitos semelhantes, evitando simplificações incorretas.
+- Utilizar citações que permitam verificar a origem das informações.
+- Identificar limitações das fontes e informações sem suporte documental.
+
+A diretriz utilizada está disponível em:
+
+[Instrução do especialista](diretrizes/instrucao-especialista.md)
+
+**Acesse o notebook compartilhado:** [INSERIR AQUI O LINK COMPARTILHÁVEL DO NOTEBOOK]
+
+## 🔎 Perguntas e respostas exploradas
+
+Durante a construção do notebook, foram realizadas perguntas para testar a capacidade de recuperação, interpretação e explicação das fontes.
+
+| Pergunta explorada | Síntese do conhecimento estudado | Fontes relacionadas |
+|---|---|---|
+| Qual é a diferença entre aprendizado supervisionado e não supervisionado? | O aprendizado supervisionado utiliza dados com rótulos conhecidos; o não supervisionado busca padrões e estruturas em dados sem rótulos fornecidos. | Google ML Crash Course e Scikit-learn. |
+| Qual é a diferença entre Bagging e Random Forest? | Bagging combina modelos treinados com amostras bootstrap. Random Forest acrescenta seleção aleatória de atributos durante a construção das árvores. | StatQuest e documentação do Scikit-learn. |
+| Como funciona o Out-of-Bag (OOB)? | Utiliza observações que ficaram fora das amostras bootstrap de determinadas árvores para produzir uma estimativa interna de desempenho. | Scikit-learn e material de estudo sobre Random Forest. |
+| Quais métricas são utilizadas na avaliação de classificadores? | Acurácia, precisão, revocação, F1-score e ROC-AUC permitem analisar diferentes aspectos do desempenho de um classificador. | Scikit-learn e Google ML Crash Course. |
+
+As respostas foram revisadas criticamente, considerando as explicações e referências apresentadas pelo notebook. As capturas de tela das respostas com citações podem ser consultadas na pasta [evidencias](evidencias/), após sua inclusão.
+
+## 📖 Conteúdos estudados
 
 ### 01. Fundamentos de Machine Learning
 
-- Conceitos de aprendizado de máquina.
+- Conceitos fundamentais de aprendizado de máquina.
 - Diferenças entre programação tradicional e Machine Learning.
 - Aprendizado supervisionado, não supervisionado e por reforço.
 - Dados de entrada (`X`) e rótulos (`y`).
 - Treinamento e previsão de modelos.
-- Estimadores, Transformers e Pipelines.
+- Estimadores, transformadores e pipelines.
 - Árvores de Decisão e Random Forest.
 
-**Material:** [01 — Fundamentos de Machine Learning](estudos/01-fundamentos-machine-learning.md)
+**Material:** [Fundamentos de Machine Learning](estudos/01-fundamentos-machine-learning.md)
 
 ### 02. Preparação e processamento de dados
 
@@ -38,7 +87,7 @@ O projeto utiliza o **NotebookLM** como ferramenta central para consulta e explo
 - Data Leakage.
 - Pipelines de processamento e treinamento.
 
-**Status:** Em desenvolvimento.
+Os conceitos de preparação e processamento de dados também são explorados no experimento prático de classificação de mensagens.
 
 ### 03. Avaliação de modelos de classificação
 
@@ -50,13 +99,11 @@ O projeto utiliza o **NotebookLM** como ferramenta central para consulta e explo
 - Curva ROC e ROC-AUC.
 - PR-AUC.
 
-**Material:** [03 — Métricas de Classificação](estudos/03-metricas-classificacao.md)
+**Material:** [Métricas de Classificação](estudos/03-metricas-classificacao.md)
 
-## 💻 Experimento prático
+## 💻 Experimento prático — Detector de Spam
 
-### Detector de Spam
-
-Foi desenvolvido um experimento introdutório de classificação de mensagens, utilizando técnicas de processamento de texto e aprendizado supervisionado.
+Foi desenvolvido um experimento introdutório de classificação de mensagens utilizando processamento de texto e aprendizado supervisionado.
 
 **Tecnologias e métodos utilizados:**
 
@@ -64,11 +111,12 @@ Foi desenvolvido um experimento introdutório de classificação de mensagens, u
 - Scikit-learn.
 - TF-IDF para representação numérica dos textos.
 - Regressão Logística para classificação.
-- Pipeline para integrar o processamento e o treinamento.
+- Pipeline para integrar processamento e treinamento.
+- Separação entre treinamento e teste com `train_test_split`.
 
 O experimento utiliza um conjunto pequeno e sintético de mensagens, criado exclusivamente para fins didáticos.
 
-**Resultados obtidos no experimento:**
+### Resultados obtidos
 
 | Métrica | Resultado |
 |---|---:|
@@ -78,34 +126,34 @@ O experimento utiliza um conjunto pequeno e sintético de mensagens, criado excl
 | F1-Score | 66,67% |
 | ROC-AUC | 0,8333 |
 
-> **Observação:** os resultados são referentes a um conjunto de teste com apenas cinco mensagens. Portanto, não representam uma avaliação confiável da capacidade de generalização do modelo em situações reais.
+**Observação:** os resultados correspondem a um conjunto de teste com apenas cinco mensagens. Portanto, não representam uma avaliação confiável da capacidade de generalização do modelo em situações reais.
 
-**Código:** [Detector de Spam](codigos/span-detector.py)
+**Código-fonte:** [span_detector.py](codigos/span_detector.py)
 
-## 🤖 Segundo cérebro com inteligência artificial
+## 🎓 Materiais produzidos
 
-O NotebookLM foi utilizado como ferramenta de apoio à construção da base de conhecimento especializada em Machine Learning.
+Como parte das atividades do notebook, foram produzidos materiais complementares para facilitar a compreensão e a revisão dos conceitos estudados.
 
-A ferramenta permite consultar as fontes adicionadas, elaborar perguntas, explorar conceitos, produzir explicações e organizar informações para os estudos.
+### Guia de estudos
 
-O processo de construção envolve:
+[📘 Guia de Estudos — Fundamentos de Machine Learning (PDF)](materiais/guia-de-estudos-machine-learning.pdf)
 
-1. Seleção e inclusão de fontes relacionadas ao tema.
-2. Configuração de instruções para orientar o especialista.
-3. Elaboração de perguntas sobre os conteúdos estudados.
-4. Análise das respostas e das referências apresentadas.
-5. Revisão técnica e organização do conhecimento.
-6. Documentação dos resultados neste repositório.
+### Mapa mental
 
-As respostas geradas por inteligência artificial são tratadas como material de apoio e passam por revisão antes de serem incorporadas à documentação.
+[🧠 Mapa Mental — Machine Learning (PNG)](materiais/mapa-mental-machine-learning.png)
+
+### Resumo em vídeo
+
+[🎬 Como o Machine Learning Bloqueia Seus Spams (MP4)](materiais/resumo-em-video-machine-learning.mp4)
 
 ## 🛠️ Tecnologias e ferramentas
 
 - **Python:** linguagem utilizada nos experimentos.
 - **Scikit-learn:** biblioteca de aprendizado de máquina.
 - **NotebookLM:** ferramenta de pesquisa e organização do conhecimento.
-- **Git e GitHub:** versionamento e documentação do projeto.
-- **Markdown:** formato utilizado para organizar os estudos.
+- **Git:** controle de versão.
+- **GitHub:** hospedagem e documentação do projeto.
+- **Markdown:** organização dos estudos e documentação.
 
 ## 📁 Organização do repositório
 
@@ -113,39 +161,35 @@ As respostas geradas por inteligência artificial são tratadas como material de
 segundo-celebro-machine-learning/
 │
 ├── README.md
+├── .gitignore
+│
+├── codigos/
+│   └── span_detector.py
+│
+├── diretrizes/
+│   └── instrucao-especialista.md
 │
 ├── estudos/
 │   ├── 01-fundamentos-machine-learning.md
 │   └── 03-metricas-classificacao.md
 │
-├── codigos/
-│   └── span-detector.py
-│
 ├── fontes/
 │   ├── fontes-textuais.md
 │   └── fontes-videos.md
 │
-├── diretrizes/
-│   └── instrucao-especialista.md
-│
 ├── materiais/
+│   ├── guia-de-estudos-machine-learning.pdf
+│   ├── mapa-mental-machine-learning.png
+│   └── resumo-em-video-machine-learning.mp4
 │
 └── evidencias/
+    └── capturas-de-tela-das-respostas-com-citacoes/
 ```
 
-*Observação: a estrutura será atualizada conforme novos estudos, fontes e materiais forem adicionados.*
+## 📌 Considerações finais
 
-## 🚀 Próximas etapas
+O desenvolvimento deste projeto permitiu explorar os fundamentos de Machine Learning e aplicar conceitos de aprendizado supervisionado em um experimento prático.
 
-- Documentar o estudo sobre preparação de dados e Data Leakage.
-- Ampliar os estudos sobre algoritmos de Machine Learning.
-- Explorar outros modelos de classificação.
-- Desenvolver novos experimentos com conjuntos de dados mais representativos.
-- Estudar técnicas de avaliação e validação de modelos.
-- Organizar as fontes e evidências utilizadas na construção do segundo cérebro.
+Além do estudo técnico, a atividade demonstrou como ferramentas de inteligência artificial podem apoiar a construção de uma base de conhecimento especializada, desde que as informações sejam verificadas, as fontes sejam consultadas e as respostas sejam analisadas criticamente.
 
-## 📌 Sobre o projeto
-
-Este repositório faz parte de uma atividade acadêmica voltada à utilização de inteligência artificial para construção de uma base de conhecimento especializada.
-
-Além de documentar os estudos sobre Machine Learning, o projeto busca demonstrar como ferramentas de IA podem apoiar a aprendizagem, a pesquisa e a organização do conhecimento, mantendo a revisão crítica e a validação das informações como etapas fundamentais do processo.
+O repositório reúne os estudos, as referências, as diretrizes do especialista, o código e os materiais produzidos durante o processo de aprendizagem.
