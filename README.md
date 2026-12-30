@@ -50,7 +50,7 @@ A diretriz utilizada está disponível em:
 
 [Instrução do especialista](diretrizes/instrucao-especialista.md)
 
-**Acesse o notebook compartilhado:** [INSERIR AQUI O LINK COMPARTILHÁVEL DO NOTEBOOK]
+**Acesse o notebook compartilhado:** https://notebook.google.com/notebook/ba17893b-09a7-43d2-8572-65f335767a29
 
 ## 🔎 Perguntas e respostas exploradas
 
